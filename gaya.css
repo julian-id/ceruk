@@ -11,7 +11,7 @@ svg{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-l
 .lewati{position:absolute;left:-999px;z-index:30;background:var(--panel);padding:8px 14px}.lewati:focus{left:12px;top:12px}
 
 /* layar pembuka */
-.layar{position:relative;height:100svh;min-height:690px;max-height:1000px;overflow:hidden;color:var(--hero);background:var(--g2)}
+.layar{position:relative;display:flex;flex-direction:column;align-items:center;min-height:min(100svh,1000px);overflow:hidden;color:var(--hero);background:var(--g2)}
 .bukit{position:absolute;inset:0;width:100%;height:100%;stroke:none}.bukit *{transition:fill .5s,stop-color .5s,transform .8s var(--lekuk),opacity .5s}
 .g1{stop-color:var(--g1)}.g2{stop-color:var(--g2)}.g3{stop-color:var(--g3)}.g4{stop-color:var(--g4)}.surya{fill:var(--surya)}.b1{fill:var(--b1)}.b2{fill:var(--b2)}.b3{fill:var(--b3)}.b4{fill:var(--b4)}
 .bintang{opacity:0}[data-mode=gelap] .bintang{opacity:.75}[data-mode=gelap] .surya{transform:translate(40px,-330px) scale(.99)}
@@ -22,11 +22,11 @@ svg{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-l
 header{position:absolute;inset:0 0 auto;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:12px clamp(16px,3vw,36px);font-size:15px}
 .nama{display:flex;align-items:center;gap:9px;text-decoration:none;font-weight:500}.nama img{border-radius:7px}
 .mode{display:flex;align-items:center;gap:8px;padding:6px 12px;border-radius:11px}.mode:hover{background:color-mix(in srgb,var(--hero) 14%,transparent)}
-.judul{position:absolute;z-index:1;left:50%;top:max(262px,33%);transform:translateX(-50%);width:min(760px,calc(100% - 40px));text-align:center}
+.judul{position:relative;z-index:1;margin-top:clamp(262px,33svh,330px);width:min(760px,calc(100% - 40px));text-align:center}
 h1{font-size:clamp(38px,6vw,68px);font-weight:300}
 .judul p{margin:16px auto 24px;max-width:33em;font-size:18px}.judul small{display:block;margin-top:12px;font-size:14px}
 .unduh{display:inline-block;background:var(--tombol);color:var(--tblteks);text-decoration:none;font-weight:500;padding:13px 28px;border-radius:14px;transition:filter .15s,transform .15s}.unduh:hover{filter:brightness(1.07)}.unduh:active{transform:scale(.97)}
-.coba{position:absolute;z-index:1;left:0;right:0;bottom:84px;text-align:center;font-size:14.5px;padding:0 20px;color:#fff}
+.coba{position:relative;z-index:1;margin:auto 0 88px;padding-top:36px!important;text-align:center;font-size:14.5px;padding:0 20px;color:#fff}
 
 /* notch dan dock milik situs */
 .ntc{position:fixed;z-index:20;top:0;left:50%;width:210px;height:32px;margin-left:-105px;padding:0 14px;border-radius:0 0 16px 16px;background:#0b0d0c;color:#dfe4de;display:flex;align-items:center;justify-content:space-between;font-size:13px;translate:0 -40px;transition:translate .3s,width .38s var(--lekuk),margin .38s var(--lekuk),height .38s var(--lekuk);font-variant-numeric:tabular-nums}
@@ -86,6 +86,6 @@ footer{margin-top:clamp(70px,9vw,120px);border-top:1px solid var(--garis);paddin
 
 @media(max-width:940px){.pamer,.ibadah,.meja,.pasang ol,.data dl,.tanya{grid-template-columns:minmax(0,1fr)}.daftar{display:flex;flex-wrap:wrap}.daftar button{padding:7px 12px}.kredit{margin-left:0}.ceruk{margin:0 20px}}
 @media(max-width:940px){.angka{grid-template-columns:1fr 1fr;justify-items:center}.angka dl{grid-column:1/-1;grid-row:1;grid-template-columns:1fr 1fr;row-gap:26px;width:100%}.angka dl>div:nth-child(3){border-left:0}.pasang ol{max-width:560px;gap:40px}}
-@media(max-width:560px){header .mode span{display:none}.nama{font-size:0}.judul{top:250px}.judul p{font-size:17px;margin:12px auto 18px}.coba{bottom:62px;font-size:13.5px}.fitur .langit{aspect-ratio:1.62}.ceruk{padding:20px 14px 16px}.sel{gap:4px}
+@media(max-width:560px){header .mode span{display:none}.nama{font-size:0}.judul{margin-top:250px}.judul p{font-size:17px;margin:12px auto 18px}.coba{margin-bottom:64px;font-size:13.5px}.fitur .langit{aspect-ratio:1.62}.ceruk{padding:20px 14px 16px}.sel{gap:4px}
  .dok{gap:5px;padding:7px 8px;height:50px;border-radius:17px}.ikn{width:36px;height:36px}.dok u,.dl{display:none}.ikn[aria-current]:after{bottom:-5px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
