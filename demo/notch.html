@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="robots" content="noindex"><title>Ceruk</title><link rel="stylesheet" href="notch.css"></head>
+<body data-tema="malam">
+<div id="gagang"></div>
+<main id="notch" aria-label="Notch Ceruk">
+ <div class="lapis kecil"><span class="num" data-jam></span><span id="lk"></span><div class="kanan"><span class="num" id="sisa"></span><span class="eq"><i></i><i></i><i></i></span><span data-cicak></span></div></div>
+ <div class="lapis info" role="status"><span data-cicak></span><div><b id="kj"></b><span id="ki"></span></div></div>
+ <div class="lapis hudl" role="status">
+  <div class="hb" data-h="suara"><button aria-label="Bisukan atau bunyikan" title="Bisukan atau bunyikan"><svg viewBox="0 0 18 18" class="i"><path/></svg></button><input type="range" min="0" max="100" aria-label="Volume"><span class="num"></span></div>
+  <div class="hb" data-h="cerah"><i><svg viewBox="0 0 18 18" class="i"><path d="M9 6a3 3 0 1 0 0 6 3 3 0 0 0 0-6M9 1.500v1.500M9 15v1.500M1.500 9H3M15 9h1.500M3.700 3.700l1 1M13.300 13.300l1 1M3.700 14.300l1-1M13.300 4.700l1-1"/></svg></i><input type="range" min="1" max="100" aria-label="Kecerahan"><span class="num"></span></div>
+ </div>
+ <div class="lapis besar">
+  <div class="tabs" role="tablist"><span data-cicak></span></div>
+  <section class="isi on" id="p-rumah">
+   <img class="sampul" id="sampul" alt=""><div class="lagu" id="lagu"><b id="lj"></b><small id="la"></small><div class="garis"><i id="pr"></i></div><div class="waktu num"><span id="pt"></span><span id="pd"></span></div>
+    <div class="ctl"><button aria-label="Lagu sebelumnya" data-m="mundur"><svg viewBox="0 0 18 18" class="i"><path d="M15 3 6 9l9 6ZM3 3v12"/></svg></button><button class="utama" id="play" data-m="main" aria-label="Putar atau jeda"></button><button aria-label="Lagu berikutnya" data-m="maju"><svg viewBox="0 0 18 18" class="i"><path d="m3 3 9 6-9 6ZM15 3v12"/></svg></button></div></div>
+   <div class="kosong" id="sepi"><b>Belum ada lagu yang diputar</b><span>Putar lagu di Spotify atau YouTube di laptop ini, nanti muncul di sini.</span></div>
+   <div class="jam"><b class="num" data-jam></b><p id="tgl"></p><p id="bat"></p></div>
+  </section>
+  <section class="isi" id="p-lirik"><div id="bl"></div><div class="kaki" id="kl"><button data-l="-0.5">Lebih lambat</button><span id="gs" class="num"></span><button data-l="0.5">Lebih cepat</button><button data-l="ganti">Ganti lirik</button></div></section>
+  <section class="isi" id="p-fokus">
+   <div class="ring"><svg viewBox="0 0 158 158"><circle cx="79" cy="79" r="70"/><circle cx="79" cy="79" r="70" id="cr"/></svg><b class="num" id="ft"></b></div>
+   <div><b style="font-size:18px">Waktunya fokus</b><p style="color:var(--m)" id="fs"></p><div class="pil" id="durasi"><button data-d="15">15 mnt</button><button data-d="25">25 mnt</button><button data-d="50">50 mnt</button></div><button class="aksi" id="fgo">Mulai</button></div>
+  </section>
+  <section class="isi" id="p-sholat">
+   <div class="next"><div><span id="sb"></span><b id="sn" class="num"></b></div><div class="pilihan"><button id="agama" aria-expanded="false" title="Ganti agama"></button><button id="tempat" title="Ganti kota" aria-expanded="false"><svg viewBox="0 0 18 18" class="i"><path d="M9 16.500S3.500 11 3.500 7a5.500 5.500 0 0 1 11 0c0 4-5.500 9.500-5.500 9.500ZM9 5.200a1.800 1.800 0 1 0 0 3.600 1.800 1.800 0 0 0 0-3.600"/></svg><span id="st"></span></button></div></div>
+   <div class="lima num" id="lima"></div>
+   <p id="hb"></p>
+   <div class="agm" id="agm" hidden></div>
+   <div id="cr2" hidden><input id="cariK" title="Nama yang kamu ketik dicari lewat Open-Meteo (data GeoNames)" placeholder="Cari kota atau daerah di seluruh dunia" aria-label="Cari kota atau daerah" autocomplete="off" maxlength="60"><button class="klr" id="gps">Lokasi sekarang</button></div>
+   <div class="kota" id="kota" hidden></div>
+   <p id="sp" role="status"></p>
+  </section>
+  <section class="isi daftar" id="p-klip"></section>
+  <section class="isi" id="p-rak"><div class="taruh" id="taruh"></div></section>
+  <section class="isi" id="p-karakter">
+   <div class="foto"><span data-cicak></span><button class="aksi" id="sapa" style="padding:7px 14px">Coba sapa</button></div>
+   <div class="opsi" id="opsi">
+    <div><span>Karakter</span><div class="plh" data-g="j"></div></div>
+    <div data-org><span>Gaya</span><div class="plh" data-g="g"></div></div>
+    <div data-org><span>Rambut</span><div class="plh" data-g="r"></div></div>
+    <div data-org><span id="lw">Warna</span><div class="plh" data-g="w"></div></div>
+    <div data-org><span>Kacamata</span><div class="plh" data-g="k"></div></div>
+    <div data-org><span>Kulit</span><div class="plh" data-g="c"></div></div>
+    <div><span>Panggilan</span><input id="nama" maxlength="20" placeholder="Nama kamu" aria-label="Nama panggilan" autocomplete="off"></div>
+    <div><span>Sapaan</span><div class="plh" data-g="s"></div></div>
+   </div>
+  </section>
+  <section class="isi kelompok" id="p-dock"><div class="kel" role="tablist"><button role="tab" style="--c:var(--pink)"><svg viewBox="0 0 18 18" class="i" aria-hidden="true"><path d="M9 2a7 7 0 1 0 0 14c1.500 0 1.500-1.500 1-2.300-.6-1.200.2-2.200 1.500-2.200H14c1.300 0 2-1 2-2.500C16 5 13 2 9 2M6 7v.01M9.500 5.500v.01M12.500 7.500v.01M5.500 10.500v.01"/></svg>Tampilan</button><button role="tab" style="--c:var(--biru)"><svg viewBox="0 0 18 18" class="i" aria-hidden="true"><path d="M6 5h6a4 4 0 0 1 0 8H6a4 4 0 0 1 0-8M6 7.500a1.500 1.500 0 1 0 0 3 1.500 1.500 0 0 0 0-3"/></svg>Perilaku</button><button role="tab" style="--c:var(--toska)"><svg viewBox="0 0 18 18" class="i" aria-hidden="true"><path d="M3 3h5v5H3ZM10 3h5v5h-5ZM3 10h5v5H3ZM10 10h5v5h-5Z"/></svg>Aplikasi</button></div>
+   <div class="sub tampil"><div class="lihat" data-l="dock" aria-hidden="true"><i class="md"><u></u><u></u><u></u><u></u></i></div><div class="rinci" data-wr="dock"><div class="br "><span>Gaya</span><div class="seg gaya"></div></div><div class="br "><span>Warna</span><div class="wrn warna"></div></div><div class="br sendiri"><span>Rona</span><div class="gs"><input type="range" class="rona" min="0" max="359" aria-label="Rona"><output></output></div></div><div class="br sendiri"><span>Terang</span><div class="gs"><input type="range" class="terang" min="3" max="95" aria-label="Terang"><output></output></div></div><div class="br "><span>Tembus</span><div class="gs"><input type="range" class="tembus" min="0" max="90" aria-label="Tembus"><output></output></div></div><div class="br biasa"><span>Ukuran</span><div class="gs"><input type="range" class="ukuran" min="28" max="60" aria-label="Ukuran" step="2" id="uk"><output></output></div></div><div class="br biasa"><span>Bentuk</span><div class="seg" data-d="bentuk"></div></div></div></div>
+   <div class="sub ubin"><button class="ub" style="--c:var(--hijau)" data-s="dock.tampil"><em><svg viewBox="0 0 18 18" class="i" aria-hidden="true"><path d="M2 4h14v10H2ZM5 11.500h8"/></svg></em><span>Tampilkan dock</span><i class="sw"></i></button><button class="ub" style="--c:var(--biru)" data-s="taskbar"><em><svg viewBox="0 0 18 18" class="i" aria-hidden="true"><path d="M2 3h14v10H2ZM2 10h14"/></svg></em><span>Ganti taskbar<small>Balik kalau ditutup</small></span><i class="sw"></i></button><div class="ub penuh " style="--c:var(--ungu)"><em><svg viewBox="0 0 18 18" class="i" aria-hidden="true"><path d="M2 9q7-9 14 0-7 9-14 0M9 7a2 2 0 1 0 0 4 2 2 0 0 0 0-4"/></svg></em><span>Sembunyi</span><div class="seg" data-d="sembunyi"></div></div></div>
+   <div class="sub kol"><div class="ub penuh dua" style="--c:var(--toska)"><em><svg viewBox="0 0 18 18" class="i" aria-hidden="true"><path d="M3 3h5v5H3ZM10 3h5v5h-5ZM3 10h5v5H3ZM10 10h5v5h-5Z"/></svg></em><span>Gaya ikon</span><button class="klr" id="gi" aria-expanded="false"></button></div><div class="plh" data-d="ikon" hidden></div><div id="car" hidden><input id="cari" placeholder="Cari aplikasi" aria-label="Cari aplikasi" autocomplete="off"><button class="klr" id="carix">Selesai</button></div><div id="la2"></div></div>
+  </section>
+  <section class="isi kelompok" id="p-setelan"><div class="kel" role="tablist"><button role="tab" style="--c:var(--pink)"><svg viewBox="0 0 18 18" class="i" aria-hidden="true"><path d="M9 2a7 7 0 1 0 0 14c1.500 0 1.500-1.500 1-2.300-.6-1.200.2-2.200 1.500-2.200H14c1.300 0 2-1 2-2.500C16 5 13 2 9 2M6 7v.01M9.500 5.500v.01M12.500 7.500v.01M5.500 10.500v.01"/></svg>Tampilan</button><button role="tab" style="--c:var(--biru)"><svg viewBox="0 0 18 18" class="i" aria-hidden="true"><path d="M6 5h6a4 4 0 0 1 0 8H6a4 4 0 0 1 0-8M6 7.500a1.500 1.500 0 1 0 0 3 1.500 1.500 0 0 0 0-3"/></svg>Perilaku</button><button role="tab" style="--c:var(--jingga)"><svg viewBox="0 0 18 18" class="i" aria-hidden="true"><path d="M3 5h12M3 9h12M3 13h7"/></svg>Lainnya</button></div>
+   <div class="sub tampil"><div class="lihat" data-l="notch" aria-hidden="true"><i class="mn"><span class="num" data-jam></span><span class="ek"><b></b><b></b><b></b></span></i></div><div class="rinci" data-wr="notch"><div class="br "><span>Gaya</span><div class="seg gaya"></div></div><div class="br "><span>Warna</span><div class="wrn warna"></div></div><div class="br sendiri"><span>Rona</span><div class="gs"><input type="range" class="rona" min="0" max="359" aria-label="Rona"><output></output></div></div><div class="br sendiri"><span>Terang</span><div class="gs"><input type="range" class="terang" min="3" max="95" aria-label="Terang"><output></output></div></div><div class="br "><span>Tembus</span><div class="gs"><input type="range" class="tembus" min="0" max="90" aria-label="Tembus"><output></output></div></div><div class="br biasa"><span>Bentuk</span><div class="seg" id="btk"></div></div></div></div>
+   <div class="sub ubin"><button class="ub" style="--c:var(--hijau)" data-s="ingat"><em><svg viewBox="0 0 18 18" class="i" aria-hidden="true"><path d="M4 12.500V8a5 5 0 0 1 10 0v4.500l1 1H3ZM7.500 15.500h3"/></svg></em><span>Waktu ibadah<small>Dikabari pas masuk</small></span><i class="sw"></i></button><button class="ub" style="--c:var(--biru)" data-s="klip"><em><svg viewBox="0 0 18 18" class="i" aria-hidden="true"><path d="M6 3H4v13h10V3h-2M6 2h6v3H6Z"/></svg></em><span>Riwayat salinan<small>Selama Ceruk nyala</small></span><i class="sw"></i></button><button class="ub penuh" style="--c:var(--pink)" data-s="lirik"><em><svg viewBox="0 0 18 18" class="i" aria-hidden="true"><path d="M7 13V4l8-2v9M7 13a2 2 0 1 1-4 0 2 2 0 0 1 4 0M15 11a2 2 0 1 1-4 0 2 2 0 0 1 4 0"/></svg></em><span>Lirik lagu<small>Judul dan artis dikirim ke lrclib.net</small></span><i class="sw"></i></button><div class="ub penuh " style="--c:var(--ungu)"><em><svg viewBox="0 0 18 18" class="i" aria-hidden="true"><path d="M2 9q7-9 14 0-7 9-14 0M9 7a2 2 0 1 0 0 4 2 2 0 0 0 0-4"/></svg></em><span>Sembunyi</span><div class="seg" id="sbn"></div></div></div>
+   <div class="sub ubin"><div class="ub penuh " style="--c:var(--pink)"><em><svg viewBox="0 0 18 18" class="i" aria-hidden="true"><path d="M9 2a7 7 0 1 0 0 14c1.500 0 1.500-1.500 1-2.300-.6-1.200.2-2.200 1.500-2.200H14c1.300 0 2-1 2-2.500C16 5 13 2 9 2M6 7v.01M9.500 5.500v.01M12.500 7.500v.01M5.500 10.500v.01"/></svg></em><span>Tema</span><div class="wrn" id="tema"></div></div><button class="ub penuh" style="--c:var(--jingga)" id="auto"><em><svg viewBox="0 0 18 18" class="i" aria-hidden="true"><path d="M9 2v6M5 4.500a6 6 0 1 0 8 0"/></svg></em><span>Jalan saat Windows nyala</span><i class="sw"></i></button><div class="ub penuh dua" style="--c:var(--merah)"><em><svg viewBox="0 0 18 18" class="i" aria-hidden="true"><path d="M9 2v6M5 4.500a6 6 0 1 0 8 0"/></svg></em><span>Tutup aplikasi</span><button class="klr" id="keluar">Keluar</button></div></div>
+  </section>
+ </div>
+</main>
+<script src="../jembatan.js"></script><script src="karakter-gambar.js"></script><script src="karakter2d.js"></script><script src="karakter.js"></script><script src="sholat.js"></script><script src="ibadah.js"></script><script src="warna.js"></script><script src="notch.js"></script>
+</body></html>

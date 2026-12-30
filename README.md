@@ -1,0 +1,49 @@
+# Ceruk
+
+Notch dan dock buat Windows 10 dan 11. Jadwal ibadah, lagu, lirik, timer fokus, dan aplikasi favorit kamu, langsung dari tepi layar. Gratis.
+
+**[Buka websitenya dan coba demonya](https://prizhaltj.github.io/ceruk/)** · **[Download Ceruk](https://github.com/prizhaltj/ceruk/releases/latest/download/Pasang-Ceruk.exe)** (142 MB, Windows 64-bit)
+
+![Notch, dock, dan judul Ceruk](gambar/bagikan.png)
+
+## Isinya
+
+**Notch**, di tengah atas layar:
+- Lagu yang lagi diputar, plus lirik yang jalan bareng lagunya
+- Jadwal ibadah menurut agama yang kamu pilih: Islam, Kristen, Katolik, Hindu, Buddha, Khonghucu, atau Kepercayaan
+- Kota dari seluruh dunia, dan hari besar berikutnya
+- Timer fokus 15, 25, atau 50 menit
+- Riwayat teks yang disalin dan rak buat naruh file sebentar
+- Karakter yang bisa diatur rambut, hijab, kacamata, dan warna kulitnya
+- Tampilan volume dan kecerahan
+
+**Dock**, di bawah layar:
+- Delapan gaya ikon, dengan ukuran, bentuk, dan warna yang bisa diatur
+- Panel Wi-Fi, Bluetooth, volume, kecerahan, dan baterai
+- Kalender
+- Menu Start versi Ceruk, lengkap dengan tombol buat matiin Ceruk dan balik ke Windows biasa
+- Bisa menggantikan taskbar Windows. Taskbar aslinya balik lagi begitu Ceruk ditutup
+
+## Cara pasang
+
+1. Download **Pasang-Ceruk.exe**, lalu buka.
+2. Kalau muncul "Windows protected your PC", klik **More info**, lalu **Run anyway**. Peringatan ini muncul karena Ceruk belum punya tanda tangan penerbit resmi.
+3. Klik **Pasang**, terus pilih agama, isi nama, dan pilih karakter.
+
+Buat update, pasang versi baru di atas yang lama. Setelan kamu nggak hilang. Buat hapus, buka Setelan Windows, Aplikasi, cari Ceruk, lalu Uninstall.
+
+## Data kamu
+
+Ceruk nggak punya akun, iklan, atau pelacak. Setelan dan pilihan agama disimpan di laptop kamu. Yang pakai internet cuma:
+- **Lirik**, awalnya mati. Kalau dinyalakan, judul lagu dan nama artis dikirim ke lrclib.net.
+- **Cari kota**. Nama yang kamu ketik dikirim ke Open-Meteo.
+
+## Yang perlu kamu tahu
+
+- Ini versi awal. Sejauh ini baru dites di Windows 10, belum di Windows 11.
+- Tanggal hari besar yang bertanda "sekitar" itu hasil hitungan, jadi bisa beda sehari dari penetapan resmi.
+- Repositori ini berisi website dan file pemasangnya, bukan kode sumber aplikasinya.
+
+Nemu masalah? [Laporin di sini](https://github.com/prizhaltj/ceruk/issues).
+
+Data tempat dari [Open-Meteo](https://open-meteo.com/) dan [GeoNames](https://www.geonames.org/), lisensi CC BY 4.0.

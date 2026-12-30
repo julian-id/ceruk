@@ -1,0 +1,69 @@
+:root{--n:#0b0d0c;--s:#1b1f1d;--t:#dfe4de;--m:#a0a9a3;--a:#a9d86e;--ink:#14200a}
+[data-tema=laut]{--n:#0a2233;--s:#143448;--t:#d8e6ec;--m:#9dbccb;--a:#6fd0e6;--ink:#06222b}
+[data-tema=pandan]{--n:#12321f;--s:#1e452d;--t:#dde8d8;--m:#a9c6ae;--a:#d9e86a;--ink:#20260a}
+[data-tema=bata]{--n:#5a2015;--s:#743022;--t:#f2dfd3;--m:#e3b9a8;--a:#ffc163;--ink:#3a1c04}
+[data-tema=kertas]{--n:#fbfaf6;--s:#eceae1;--t:#3a3f38;--m:#63695f;--a:#3f7d3a;--ink:#fff}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;overflow:hidden;background:transparent}
+body{font:14px/1.4 "Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;color:var(--t);user-select:none;position:relative}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.num{font-variant-numeric:tabular-nums}
+.dock{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);height:calc(var(--u)*1.42);padding:0 calc(var(--u)*.22);border-radius:calc(var(--u)*.45);background:var(--bg);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--t) 12%,transparent);display:flex;align-items:center;gap:calc(var(--u)*.15);white-space:nowrap;transition:transform .22s ease-out}
+.pil .dock{border-radius:calc(var(--u)*.71);padding:0 calc(var(--u)*.34)}
+.penuh .dock{left:0;right:0;bottom:0;transform:none;border-radius:0;justify-content:center}
+.umpet .dock{transform:translate(-50%,90px)}.penuh.umpet .dock{transform:translateY(80px)}
+#gagang{position:absolute;bottom:0;left:50%;width:180px;height:5px;margin-left:-90px;visibility:hidden}
+#gagang:after{content:"";position:absolute;inset:2px 0 0;border-radius:3px 3px 0 0;background:var(--a);opacity:.5}
+.umpet #gagang{visibility:visible}
+.ap{--z:1;width:calc(var(--u)*var(--z));height:var(--u);position:relative;flex:none;padding:0;transition:width .09s linear}
+.ap i{position:absolute;bottom:0;left:0;width:100%;aspect-ratio:1;border-radius:25%;display:grid;place-items:center;overflow:hidden;font-style:normal}
+.pil .ap i{border-radius:50%}
+.ap img{width:66%;height:66%;object-fit:contain;filter:drop-shadow(0 1px 1.5px #0005);-webkit-user-drag:none}
+.ap img.kotak{border-radius:22%}
+.ap b{font-size:20px}
+.ap:active i{filter:brightness(.8)}
+.ap:after{content:"";position:absolute;bottom:calc(var(--u)*-.15);left:50%;width:4px;height:4px;margin-left:-2px;border-radius:50%}
+.ap.jalan:after{background:var(--a)}
+.ap span{position:absolute;bottom:calc(var(--u)*var(--z) + 12px);left:50%;transform:translateX(-50%);padding:4px 10px;border-radius:9px;background:var(--n);color:var(--t);opacity:0;pointer-events:none;transition:opacity .12s;z-index:2}
+.ap:hover span{opacity:1}
+/* gaya ikon: logo asli selalu dipakai, yang ganti alasnya */
+[data-ikon=kaca] .ap i{background:linear-gradient(145deg,#ffffff80,#ffffff0a 42%,#ffffff33),color-mix(in srgb,var(--t) 16%,transparent);box-shadow:inset 0 0 0 1.3px #ffffff99}
+[data-tema=kertas] [data-ikon=kaca] .ap i,[data-tema=kertas][data-ikon=kaca] .ap i{box-shadow:inset 0 0 0 1.3px #fff,0 0 0 1px #0002}
+[data-ikon=warna] .ap img{width:88%;height:88%}
+[data-ikon=minimalis] .ap img{width:76%;height:76%;filter:grayscale(1) contrast(1.1)}
+[data-ikon=satu] .ap i{background:var(--a)}[data-ikon=satu] .ap img{filter:grayscale(1) contrast(1.15)}
+[data-ikon=pastel] .ap i{background:color-mix(in srgb,var(--w,#888) 28%,#fff)}
+[data-ikon=garis] .ap i{box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--w,#888) 70%,var(--t))}
+[data-ikon=neon] .ap i{background:#0c0a18;box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--w,#888) 60%,#fff),inset 0 0 9px var(--w,#888)}
+[data-ikon=timbul] .ap i{background:linear-gradient(#ffffff66,#fff0 50%,#0004),color-mix(in srgb,var(--w,#888) 45%,#f4f4f4);box-shadow:inset 0 2px 1px #ffffffa0,inset 0 -2px 2px #0003}
+.tb{width:calc(var(--u)*.72);height:calc(var(--u)*.8);border-radius:calc(var(--u)*.24);display:grid;place-items:center;flex:none;padding:0}
+.tb:hover,.stat button:hover{background:color-mix(in srgb,var(--t) 13%,transparent)}
+.tb svg{width:calc(var(--u)*.42);height:calc(var(--u)*.42);fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.tbs{display:flex}.stat button{text-align:left;padding:0 5px;margin:0 -5px;border-radius:8px}
+body:not(.taskbar) .ganti{display:none}
+#bl:has(+#lain:empty){display:none}
+.batas{width:1.5px;height:calc(var(--u)*.7);background:color-mix(in srgb,var(--t) 18%,transparent);margin:0 3px;flex:none}
+.stat{display:flex;gap:16px;font-size:13px;line-height:1.25;padding-right:6px}.stat small{display:block;color:var(--m);font-size:12px}.stat b{font-weight:600;display:block}
+@media(prefers-reduced-motion:reduce){*,*:after{transition:none!important}}
+.stat b,.ap b{font-weight:400}
+body{--u:40px;font-size:12.5px}.stat{font-size:clamp(10px,calc(var(--u)*.29),15px);gap:calc(var(--u)*.3)}.stat small{font-size:clamp(9.5px,calc(var(--u)*.27),14px)}
+.ap b{font-size:calc(var(--u)*.42)}
+/* isi tombol sering digambar ulang: klik harus selalu jatuh ke tombolnya, bukan ke gambarnya */
+[data-t]>*{pointer-events:none}
+.dock [data-t]:active,.dock .tekan{background:color-mix(in srgb,var(--t) 24%,transparent)}
+/* status: bluetooth, wi-fi, baterai */
+body{--l:#ff9a8c;--h:#ffd166}
+.sts{display:flex;align-items:center;gap:calc(var(--u)*.16);height:calc(var(--u)*.8);padding:0 calc(var(--u)*.16);border-radius:calc(var(--u)*.24);flex:none;font-size:clamp(10px,calc(var(--u)*.29),15px)}
+.sts:hover{background:color-mix(in srgb,var(--t) 13%,transparent)}
+.sts i{display:flex;align-items:center;gap:4px;font-style:normal}.sts i:empty{display:none}
+.sts svg{width:calc(var(--u)*.42);height:calc(var(--u)*.42);fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.sts .sambung{color:var(--a)}
+.bat.cas,.bat.penuh{color:color-mix(in srgb,var(--a) 72%,var(--t))}.bat.hemat{color:var(--h)}.bat.rendah{color:var(--l)}
+.sts svg.bt:not(.biasa){width:calc(var(--u)*.63)}
+/* latar kaca: kilau di atas, tepi terang. Tanpa blur supaya ringan */
+.kaca .dock,.kaca .kal{background:linear-gradient(180deg,#ffffff3d,#ffffff12 42%,#ffffff05 60%,#ffffff1f),var(--bg);box-shadow:inset 0 0 0 1px #ffffff47,inset 0 1px 0 #ffffff80}
+.kaca .kal{background:linear-gradient(180deg,#ffffff24,#fff0 90px),var(--bg)}
+/* hampir bening: tulisan diberi bayangan warna latar supaya tetap terbaca */
+.bening .stat,.bening .stat button,.bening .sts{text-shadow:0 0 1px var(--n),0 0 2px var(--n),0 0 4px var(--n),0 0 8px var(--n),0 0 8px var(--n)}
+.bening .stat small{color:var(--t)}
+.bening .tb svg,.bening .sts svg{filter:drop-shadow(0 0 1px var(--n)) drop-shadow(0 0 1px var(--n)) drop-shadow(0 0 3px var(--n))}
