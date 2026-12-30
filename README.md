@@ -13,6 +13,8 @@ Notch dan dock buat Windows 10 dan 11. Jadwal ibadah, lagu, lirik, timer fokus, 
 - Jadwal ibadah menurut agama yang kamu pilih: Islam, Kristen, Katolik, Hindu, Buddha, Khonghucu, atau Kepercayaan
 - Kota dari seluruh dunia, dan hari besar berikutnya
 - Timer fokus 15, 25, atau 50 menit
+- Pengingat minum dengan target harian, dan ajakan peregangan lengkap dengan contoh gerakannya
+- Kabar waktu baterai penuh atau tinggal sedikit
 - Riwayat teks yang disalin dan rak buat naruh file sebentar
 - Karakter yang bisa diatur rambut, hijab, kacamata, dan warna kulitnya
 - Tampilan volume dan kecerahan
