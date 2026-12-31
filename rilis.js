@@ -2,7 +2,7 @@
 const RILIS=[
  {v:'0.2.5',tgl:'31 Desember 2026',isi:[
   ['baru','Ceruk Pro','Sembilan alat kerja di tab bintang: ambil layar, teks cepat, ruang kerja, PDF, kirim dari HP, dan lainnya. Tiap fitur bisa kamu coba sekali.','notch-pro'],
-  ['baru','Lima tema baru','Aurora, Batik, Retro, Neon, dan Senja, buat notch sekaligus dock. Bagian dari Ceruk Pro.','notch-tema'],
+  ['baru','Lima tema baru','Aurora, Batik, Retro, Neon, dan Senja, buat notch sekaligus dock. Gaya Kaca juga pindah ke Ceruk Pro, tapi yang udah memakainya tetap bisa.','notch-tema'],
   ['baru','Volume tiap aplikasi','Kecilin musiknya aja tanpa ngecilin suara rapat. Tiap aplikasi punya gesernya sendiri di panel.','baru-suara'],
   ['baru','Catatan cepat','Tulis tugas atau hal yang jangan sampai lupa langsung di notch, terus centang kalau udah beres.','notch-catatan'],
   ['baru','Rekap mingguan','Lihat berapa lama kamu fokus dan di laptop, sama berapa gelas kamu minum minggu ini.','notch-rekap'],
