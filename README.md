@@ -43,7 +43,7 @@ Buat update, pasang versi baru di atas yang lama. Setelan kamu nggak hilang. Bua
 ## Data kamu
 
 Ceruk nggak punya akun, iklan, atau pelacak. Setelan dan pilihan agama disimpan di laptop kamu. Yang pakai internet cuma:
-- **Lirik**, awalnya mati. Kalau dinyalakan, judul lagu dan nama artis dikirim ke lrclib.net, atau lrcmux.dev kalau belum ketemu.
+- **Lirik**, awalnya mati. Kalau dinyalakan, judul lagu dan nama artis dikirim ke layanan lirik online.
 - **Cek versi baru**, dua kali sehari ke website ini, tanpa mengirim data kamu. Bisa dimatikan dari klik kanan ikon Ceruk di dekat jam.
 
 ## Yang perlu kamu tahu
