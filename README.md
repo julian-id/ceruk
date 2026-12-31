@@ -2,7 +2,7 @@
 
 Notch dan dock buat Windows 10 dan 11. Jadwal ibadah, lagu, lirik, timer fokus, dan aplikasi favorit kamu, langsung dari tepi layar. Gratis.
 
-**[Buka websitenya dan coba demonya](https://prizhaltj.github.io/ceruk/)** · **[Download Ceruk](https://github.com/prizhaltj/ceruk/releases/latest/download/Pasang-Ceruk.exe)** (142 MB, Windows 64-bit)
+**[Buka websitenya dan coba demonya](https://prizhaltj.github.io/ceruk/)** · **[Download Ceruk](https://github.com/prizhaltj/ceruk/releases/latest/download/Pasang-Ceruk.exe)** (97 MB, Windows 64-bit)
 
 ![Notch, dock, dan judul Ceruk](gambar/bagikan.png)
 
@@ -28,6 +28,10 @@ Notch dan dock buat Windows 10 dan 11. Jadwal ibadah, lagu, lirik, timer fokus, 
 - Menu Start versi Ceruk, lengkap dengan tombol buat matiin Ceruk dan balik ke Windows biasa
 - Bisa menggantikan taskbar Windows. Taskbar aslinya balik lagi begitu Ceruk ditutup
 
+## Ceruk Pro
+
+Sembilan alat berbayar di tab bintang: ambil layar dan salin teksnya, coret dan blur, layar privasi, teks cepat, ruang kerja, PDF, kirim dari HP, rapiin folder Download, dan lima tema. Tiap fitur bisa dicoba sekali. Harga perkenalan Rp39.000, bayar sekali: [beli di sini](https://lynk.id/juragancuanid/8qwqknqo58ww). Fitur lainnya tetap gratis.
+
 ## Cara pasang
 
 1. Download **Pasang-Ceruk.exe**, lalu buka.
@@ -40,7 +44,6 @@ Buat update, pasang versi baru di atas yang lama. Setelan kamu nggak hilang. Bua
 
 Ceruk nggak punya akun, iklan, atau pelacak. Setelan dan pilihan agama disimpan di laptop kamu. Yang pakai internet cuma:
 - **Lirik**, awalnya mati. Kalau dinyalakan, judul lagu dan nama artis dikirim ke lrclib.net, atau lrcmux.dev kalau belum ketemu.
-- **Cari kota**. Nama yang kamu ketik dikirim ke Open-Meteo.
 - **Cek versi baru**, dua kali sehari ke website ini, tanpa mengirim data kamu. Bisa dimatikan dari klik kanan ikon Ceruk di dekat jam.
 
 ## Yang perlu kamu tahu
@@ -51,4 +54,4 @@ Ceruk nggak punya akun, iklan, atau pelacak. Setelan dan pilihan agama disimpan 
 
 Nemu masalah? [Laporin di sini](https://github.com/prizhaltj/ceruk/issues).
 
-Data tempat dari [Open-Meteo](https://open-meteo.com/) dan [GeoNames](https://www.geonames.org/), lisensi CC BY 4.0.
+Data tempat dari [GeoNames](https://www.geonames.org/), lisensi CC BY 4.0.

@@ -1,6 +1,8 @@
 /* Isi bagian "Yang baru" di website dan catatan rilis di GitHub. Tiap rilis: tambah satu entri di paling atas. */
 const RILIS=[
  {v:'0.2.5',tgl:'31 Desember 2026',isi:[
+  ['baru','Ceruk Pro','Sembilan alat kerja di tab bintang: ambil layar, teks cepat, ruang kerja, PDF, kirim dari HP, dan lainnya. Tiap fitur bisa kamu coba sekali.','notch-pro'],
+  ['baru','Lima tema baru','Aurora, Batik, Retro, Neon, dan Senja, buat notch sekaligus dock. Bagian dari Ceruk Pro.','notch-tema'],
   ['baru','Volume tiap aplikasi','Kecilin musiknya aja tanpa ngecilin suara rapat. Tiap aplikasi punya gesernya sendiri di panel.','baru-suara'],
   ['baru','Catatan cepat','Tulis tugas atau hal yang jangan sampai lupa langsung di notch, terus centang kalau udah beres.','notch-catatan'],
   ['baru','Rekap mingguan','Lihat berapa lama kamu fokus dan di laptop, sama berapa gelas kamu minum minggu ini.','notch-rekap'],
@@ -8,6 +10,8 @@ const RILIS=[
   ['baru','Baterai earphone','Sisa baterainya kelihatan di panel, dan kamu dikabari kalau tinggal 20%. Buat perangkat Bluetooth yang mengirim angkanya.','notch-earphone'],
   ['baru','Pilih suara keluar ke mana','Klik panah di sebelah volume, terus pilih speaker, headphone, atau layar. Nggak perlu buka setelan Windows.','baru-suara'],
   ['baru','Mode gelap dan terang laptop','Ganti tampilan Windows sekali klik dari panel, atau pilih Otomatis biar terang waktu siang dan gelap mulai magrib.','baru-mode'],
+  ['beres','Lebih ringan','Download-nya turun dari 142 jadi 97 MB, dan memori yang dipakai lebih hemat.','notch-rumah'],
+  ['beres','Cari kota tanpa internet','Puluhan ribu kota dari seluruh dunia sekarang ada di aplikasinya, jadi hasilnya muncul lebih cepat.','notch-kota'],
   ['beres','Setelan jadi satu','Pengaturan notch dan dock sekarang di satu tempat, dengan nama dan pilihan yang lebih gampang dipahami.','notch-setelan'],
   ['beres','Lirik lebih gampang ketemu','Judul video yang ribet sekarang dirapikan dulu, dan liriknya dicari di dua sumber.','notch-lirik']]},
  {v:'0.2.4',tgl:'30 Desember 2026',isi:[

@@ -100,3 +100,12 @@ footer{margin-top:clamp(70px,9vw,120px);border-top:1px solid var(--garis);paddin
 @media(max-width:560px){header .mode span{display:none}.nama{font-size:0}.judul{margin-top:250px}.judul p{font-size:17px;margin:12px auto 18px}.coba{margin-bottom:64px;font-size:13.5px}.fitur .langit{aspect-ratio:1.62}.ceruk{padding:20px 14px 16px}.sel{gap:4px}
  .dok{gap:5px;padding:7px 8px;height:50px;border-radius:17px}.ikn{width:36px;height:36px}.dok u,.dl{display:none}.ikn[aria-current]:after{bottom:-5px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+/* ceruk pro */
+.pro-atas{display:grid;grid-template-columns:1fr auto;gap:24px clamp(24px,5vw,64px);align-items:end}
+.harga{display:grid;justify-items:start;gap:4px}.harga p{display:flex;align-items:baseline;gap:12px;white-space:nowrap}.harga s{color:var(--redup);font-size:20px}.harga b{font:400 clamp(38px,4.6vw,54px)/1 var(--judul);letter-spacing:-.03em}.harga small{color:var(--redup);font-size:15px}.harga .unduh{margin-top:12px}
+.pro-isi{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(22px,3.5vw,44px);margin-top:36px;align-items:start}
+#pG{display:flex;justify-content:center;aspect-ratio:1.45}#pG img{width:min(520px,96%);height:auto;align-self:flex-start}#pT{margin-top:14px}
+#pL{list-style:none;padding:0;display:grid}#pL li{display:flex;gap:14px;padding:11px 0;border-top:1px solid var(--garis)}#pL li:first-child{border-top:0;padding-top:0}#pL svg{margin-top:4px;color:var(--aksen)}#pL b{display:block;font-size:18px;line-height:1.35}#pL span{color:var(--redup);font-size:16px;line-height:1.45;display:block}
+.pro>.kecil{margin-top:22px}
+@media(max-width:860px){.pro-atas,.pro-isi{grid-template-columns:minmax(0,1fr)}}

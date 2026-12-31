@@ -7,7 +7,10 @@ const WARNA = {
   beda: (a, b) => { const x = WARNA.terang(a) + .05, y = WARNA.terang(b) + .05; return Math.max(x, y) / Math.min(x, y) },
   hsl: (h, s, l) => { const a = s * Math.min(l, 1 - l), f = n => { const k = (n + h / 30) % 12; return 255 * (l - a * Math.max(-1, Math.min(k - 3, 9 - k, 1))) }; return WARNA.hex([f(0), f(8), f(4)]) },
   keHsl: c => { const [r, g, b] = WARNA.rgb(c).map(x => x / 255), x = Math.max(r, g, b), n = Math.min(r, g, b), d = x - n, l = (x + n) / 2; const h = !d ? 0 : x === r ? ((g - b) / d + 6) % 6 : x === g ? (b - r) / d + 2 : (r - g) / d + 4; return [h * 60, d ? d / (1 - Math.abs(2 * l - 1)) : 0, l] },
-  AKSEN: { malam: '#a9d86e', laut: '#6fd0e6', pandan: '#d9e86a', bata: '#ffc163', kertas: '#3f7d3a' },
+  DASAR: { malam: '#0b0d0c', laut: '#0a2233', pandan: '#12321f', bata: '#5a2015', kertas: '#fbfaf6' },
+  DASAR_PRO: { aurora: '#0c1626', batik: '#33190f', retro: '#c0c0c0', neon: '#08060f', senja: '#33163a' },
+  dasar: t => WARNA.DASAR[t] || WARNA.DASAR_PRO[t] || WARNA.DASAR.malam,
+  AKSEN: { malam: '#a9d86e', laut: '#6fd0e6', pandan: '#d9e86a', bata: '#ffc163', kertas: '#3f7d3a', aurora: '#7ef0c1', batik: '#e6b45c', retro: '#000080', neon: '#3df0ff', senja: '#ffb27a' },
   /* pastel: rona warna pilihan (atau aksen tema) dibuat muda; abu-abu tetap abu-abu muda */
   pastel(c, tema) { const [h, s] = WARNA.keHsl(c || WARNA.AKSEN[tema] || WARNA.AKSEN.malam); return WARNA.hsl(h, s < .12 ? .04 : .55, .87) },
   /* latar dock (dipakai juga oleh kalender dan panel) dan notch: d = {latar, warna, tembus} */
@@ -15,6 +18,7 @@ const WARNA = {
     const tembus = Math.min(d.tembus, maks);
     WARNA.pakai(el, d.latar === 'pastel' ? WARNA.pastel(d.warna, tema) : d.warna, tembus, tema);
     el.classList.toggle('kaca', d.latar === 'kaca');
+    /* hiasan tema Pro cuma dipakai di warna bawaannya */ el.classList.toggle('pola', d.latar === 'warna' && !d.warna);
     el.classList.toggle('bening', tembus > 30);
     el.classList.toggle('muda', d.latar === 'pastel');
     el.style.setProperty('--l', WARNA.terang(getComputedStyle(el).getPropertyValue('--n').trim()) > .18 ? '#a5281b' : '#ff9a8c');
