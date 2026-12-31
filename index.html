@@ -3,7 +3,7 @@
 <title>Ceruk: notch dan dock buat Windows</title>
 <meta name="description" content="Aplikasi gratis buat Windows 10 dan 11. Jadwal ibadah, lagu, lirik, timer fokus, dan aplikasi favorit, langsung dari tepi layar.">
 <meta property="og:title" content="Ceruk: notch dan dock buat Windows"><meta property="og:description" content="Jadwal ibadah, lagu, lirik, timer fokus, dan aplikasi favorit, langsung dari tepi layar. Gratis."><meta property="og:type" content="website"><meta property="og:url" content="https://prizhaltj.github.io/ceruk/"><meta property="og:image" content="https://prizhaltj.github.io/ceruk/gambar/bagikan.png"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="ikon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..500&family=Hanken+Grotesk:wght@400;500&display=swap"><link rel="stylesheet" href="gaya.css?2"><script src="mode.js"></script><script src="hub.js?3"></script></head>
+<link rel="icon" href="ikon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..500&family=Hanken+Grotesk:wght@400;500&display=swap"><link rel="stylesheet" href="gaya.css?3"><script src="mode.js"></script><script src="hub.js?3"></script></head>
 <body>
 <a class="lewati" href="#isi">Langsung ke isi</a>
 <div class="ntc" id="ntc" aria-hidden="true"><span id="njam"></span><b id="nbag"></b><i class="eq"><u></u><u></u><u></u></i></div>
@@ -15,7 +15,7 @@
  <header><a class="nama" href="#atas"><img src="ikon.png" alt="" width="26" height="26">Ceruk</a><button class="mode" data-mode><svg viewBox="0 0 18 18" aria-hidden="true"><path/></svg><span></span></button></header>
  <iframe id="b-notch" src="demo/notch.html" title="Demo notch Ceruk yang bisa dicoba"></iframe>
  <div class="judul"><h1>Notch dan dock buat Windows kamu</h1><p>Jadwal ibadah, lagu, lirik, timer fokus, dan aplikasi favorit, tinggal arahkan kursor ke tepi layar.</p>
-  <a class="unduh" data-unduh href="#">Download gratis</a><small>Windows 10 dan 11, 64-bit · 142 MB · versi 0.2</small></div>
+  <a class="unduh" data-unduh href="#">Download gratis</a><small>Windows 10 dan 11, 64-bit · 142 MB · versi <span id="bH">0.2</span></small><a class="lihat" href="#baru" id="bA"></a></div>
  <p class="coba">Notch di atas dan dock di bawah ini beneran jalan. Coba arahkan kursor, atau klik tombol Start di kiri dock.</p>
  <iframe id="b-mulai" src="demo/mulai.html" title="Demo menu Start Ceruk" hidden></iframe>
  <iframe id="b-dock" src="demo/dock.html" title="Demo dock Ceruk yang bisa dicoba"></iframe>
@@ -25,6 +25,11 @@
  <section class="angka" aria-label="Ceruk dalam angka"><button class="org kiri" data-org="a" aria-label="Sapa karakter"><img src="gambar/orang-a.png" alt="" width="240" height="240"><span></span></button>
   <dl><div><dd id="unduhan"><span class="gulir">–</span></dd><dt><i class="hidup" hidden></i><span id="uKet">kali di-download</span></dt></div><div><dd>8</dd><dt>gaya ikon dock</dt></div><div><dd>Rp0</dd><dt>semua fitur kebuka</dt></div><div><dd>10 &amp; 11</dd><dt>Windows 64-bit</dt></div></dl>
   <button class="org kanan" data-org="b" aria-label="Sapa karakter"><img src="gambar/orang-b.png" alt="" width="240" height="240"><span></span></button></section>
+ <section class="bagian baru" id="baru" data-bag="Yang baru"><div class="bj"><h2>Yang baru di <span id="bV"></span></h2><p class="ket" id="bT"></p></div>
+  <div class="etalase"><div class="langit" id="bG"><img alt="" id="bI"></div><div class="kabar" id="bL" role="tablist" aria-label="Yang baru di versi ini"></div></div>
+  <div class="lama" id="bS"></div>
+ </section>
+
  <section class="bagian fitur" id="fitur" data-bag="Isi notch"><h2>Yang ada di dalam notch</h2>
   <div class="pamer"><div class="daftar" role="tablist" aria-label="Fitur notch" id="daftar"></div>
    <div role="tabpanel" id="papan"><div class="langit"><img id="gF" alt="" width="880" height="512"></div><p id="tF" aria-live="polite"></p></div></div>
@@ -50,7 +55,7 @@
 
  <section class="bagian data" id="data" data-bag="Data kamu"><h2>Data kamu tetap di laptop kamu</h2>
   <p class="ket">Ceruk nggak punya akun, iklan, atau pelacak. Setelan disimpan di laptop sendiri. Cuma dua hal yang pakai internet:</p>
-  <dl><div><dt>Lirik lagu</dt><dd>Awalnya mati. Kalau kamu nyalakan, judul lagu dan nama artis dikirim ke lrclib.net buat dicari liriknya.</dd></div><div><dt>Cari kota</dt><dd>Nama kota yang kamu ketik dikirim ke Open-Meteo. Kota besar di Indonesia udah tersedia tanpa internet.</dd></div></dl></section>
+  <dl><div><dt>Lirik lagu</dt><dd>Awalnya mati. Kalau kamu nyalakan, judul lagu dan nama artis dikirim ke lrclib.net, atau lrcmux.dev kalau belum ketemu, buat dicari liriknya.</dd></div><div><dt>Cari kota</dt><dd>Nama kota yang kamu ketik dikirim ke Open-Meteo. Kota besar di Indonesia udah tersedia tanpa internet.</dd></div></dl></section>
 
  <section class="bagian tanya" id="tanya" data-bag="Tanya jawab"><h2>Tanya jawab</h2><div>
   <details><summary>Beneran gratis?</summary><p>Iya. Semua fiturnya kebuka, nggak ada versi berbayar.</p></details>
@@ -63,5 +68,5 @@
 </main>
 <footer><p>Ceruk versi 0.2</p><nav aria-label="Tautan"><a data-repo href="#">GitHub</a><a data-lapor href="#">Lapor masalah</a></nav><p class="kredit">Data tempat: <a href="https://open-meteo.com/">Open-Meteo</a> dan GeoNames, CC BY 4.0.</p></footer>
 <nav class="dok" id="dok" aria-label="Bagian halaman"></nav>
-<script src="demo/sholat.js"></script><script src="demo/ibadah.js"></script><script src="demo/warna.js"></script><script src="situs.js?3"></script>
+<script src="demo/sholat.js"></script><script src="demo/ibadah.js"></script><script src="demo/warna.js"></script><script src="rilis.js?1"></script><script src="situs.js?4"></script>
 </body></html>

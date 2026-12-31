@@ -21,7 +21,7 @@ Notch dan dock buat Windows 10 dan 11. Jadwal ibadah, lagu, lirik, timer fokus, 
 
 **Dock**, di bawah layar:
 - Delapan gaya ikon, dengan ukuran, bentuk, dan warna yang bisa diatur
-- Panel Wi-Fi, Bluetooth, volume, kecerahan, dan baterai
+- Panel Wi-Fi, Bluetooth, volume, kecerahan, dan baterai, plus pilihan suara keluar ke mana dan mode gelap atau terang laptop
 - Kalender
 - Menu Start versi Ceruk, lengkap dengan tombol buat matiin Ceruk dan balik ke Windows biasa
 - Bisa menggantikan taskbar Windows. Taskbar aslinya balik lagi begitu Ceruk ditutup
@@ -37,7 +37,7 @@ Buat update, pasang versi baru di atas yang lama. Setelan kamu nggak hilang. Bua
 ## Data kamu
 
 Ceruk nggak punya akun, iklan, atau pelacak. Setelan dan pilihan agama disimpan di laptop kamu. Yang pakai internet cuma:
-- **Lirik**, awalnya mati. Kalau dinyalakan, judul lagu dan nama artis dikirim ke lrclib.net.
+- **Lirik**, awalnya mati. Kalau dinyalakan, judul lagu dan nama artis dikirim ke lrclib.net, atau lrcmux.dev kalau belum ketemu.
 - **Cari kota**. Nama yang kamu ketik dikirim ke Open-Meteo.
 
 ## Yang perlu kamu tahu
