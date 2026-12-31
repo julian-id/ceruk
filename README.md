@@ -15,13 +15,15 @@ Notch dan dock buat Windows 10 dan 11. Jadwal ibadah, lagu, lirik, timer fokus, 
 - Timer fokus 15, 25, atau 50 menit
 - Pengingat minum dengan target harian, dan ajakan peregangan lengkap dengan contoh gerakannya
 - Kabar waktu baterai penuh atau tinggal sedikit
+- Catatan dan daftar tugas, plus rekap mingguan fokus, minum, peregangan, dan waktu di laptop
+- Kabar kalau ada versi baru, tinggal klik buat update
 - Riwayat teks yang disalin dan rak buat naruh file sebentar
 - Karakter yang bisa diatur rambut, hijab, kacamata, dan warna kulitnya
 - Tampilan volume dan kecerahan
 
 **Dock**, di bawah layar:
 - Delapan gaya ikon, dengan ukuran, bentuk, dan warna yang bisa diatur
-- Panel Wi-Fi, Bluetooth, volume, kecerahan, dan baterai, plus pilihan suara keluar ke mana dan mode gelap atau terang laptop
+- Panel Wi-Fi, Bluetooth, volume, kecerahan, dan baterai, plus pilihan suara keluar ke mana, volume tiap aplikasi, baterai earphone, dan mode gelap, terang, atau otomatis buat laptop
 - Kalender
 - Menu Start versi Ceruk, lengkap dengan tombol buat matiin Ceruk dan balik ke Windows biasa
 - Bisa menggantikan taskbar Windows. Taskbar aslinya balik lagi begitu Ceruk ditutup
@@ -39,6 +41,7 @@ Buat update, pasang versi baru di atas yang lama. Setelan kamu nggak hilang. Bua
 Ceruk nggak punya akun, iklan, atau pelacak. Setelan dan pilihan agama disimpan di laptop kamu. Yang pakai internet cuma:
 - **Lirik**, awalnya mati. Kalau dinyalakan, judul lagu dan nama artis dikirim ke lrclib.net, atau lrcmux.dev kalau belum ketemu.
 - **Cari kota**. Nama yang kamu ketik dikirim ke Open-Meteo.
+- **Cek versi baru**, dua kali sehari ke website ini, tanpa mengirim data kamu. Bisa dimatikan dari klik kanan ikon Ceruk di dekat jam.
 
 ## Yang perlu kamu tahu
 

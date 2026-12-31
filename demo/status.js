@@ -3,7 +3,8 @@ const JALUR={bt:'M5.500 5.500 12 12.300 9 15.500V2.500l3 3.200-6.500 6.800',wifi
 const svg=(isi,x='')=>'<svg viewBox="0 0 18 18" aria-hidden="true"'+x+'>'+isi+'</svg>',garis=(d,o=1)=>'<path d="'+d+'"'+(o<1?' opacity="'+o+'"':'')+'/>';
 const ikonBt=b=>svg(garis(JALUR.bt,b.nyala?1:.45)+(b.nyala?'':garis(JALUR.coret))),
  ikonWifi=w=>svg(JALUR.wifi.map((d,i)=>garis(d,w.nyala&&w.nama&&w.bar>i+(i?1:0)?1:.35)).join('')+(w.nyala?'':garis(JALUR.coret)));
-const ketBt=b=>!b.ada?'Nggak ada di laptop ini':!b.nyala?'Mati':b.alat.length?b.alat.join(', '):'Belum ada yang nyambung',ketWifi=(w,k)=>!w.ada?'Nggak ada di laptop ini':!w.nyala?'Mati':w.nama||(k?'Pakai kabel':'Belum nyambung');
+/* sisa baterai perangkat, kalau perangkatnya mengirim angkanya */const sisaAlat=(b,n)=>{const x=b?.bat?.find(y=>y.n===n);return x?' '+x.b+'%':undefined};
+const ketBt=b=>!b.ada?'Nggak ada di laptop ini':!b.nyala?'Mati':b.alat.length?b.alat.map(n=>n+(sisaAlat(b,n)??'')).join(', '):'Belum ada yang nyambung',ketWifi=(w,k)=>!w.ada?'Nggak ada di laptop ini':!w.nyala?'Mati':w.nama||(k?'Pakai kabel':'Belum nyambung');
 /* baterai: tiap keadaan punya tanda sendiri di sebelah kanan, jadi tidak cuma beda warna */
 const TANDA={cas:'<path d="M23.200 3.500 19.300 9.800h2.900l-1 4.900 4-6.500h-3Z" fill="currentColor" stroke-width=".6"/>',penuh:'<path d="m19.300 9.500 2 2.200 4-5" stroke-width="2"/>',colok:'<path d="M20.800 4.300v2.500M23.800 4.300v2.500M19.500 6.800h5.600v1.700a2.800 2.800 0 0 1-5.600 0ZM22.300 11.300v3"/>',hemat:'<path d="M25.300 4.800Q19 4.800 19 9.400q0 2.700 2.700 2.700 4.100 0 3.600-7.300Z" fill="currentColor" stroke-width=".6"/><path d="M19 14.200q.4-2 1.700-3.400"/>',rendah:'<path d="M22 4.800v4.700M22 12.900v.01" stroke-width="2.200"/>'};
 const KETBAT={cas:'lagi dicas',penuh:'penuh, charger boleh dicabut',colok:'charger nyambung, tapi lagi nggak ngisi',hemat:'mode hemat nyala',rendah:'tinggal sedikit, colok charger',biasa:''};

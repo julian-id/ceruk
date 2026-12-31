@@ -1,8 +1,14 @@
 /* Isi bagian "Yang baru" di website dan catatan rilis di GitHub. Tiap rilis: tambah satu entri di paling atas. */
 const RILIS=[
  {v:'0.2.5',tgl:'31 Desember 2026',isi:[
+  ['baru','Volume tiap aplikasi','Kecilin musiknya aja tanpa ngecilin suara rapat. Tiap aplikasi punya gesernya sendiri di panel.','baru-suara'],
+  ['baru','Catatan cepat','Tulis tugas atau hal yang jangan sampai lupa langsung di notch, terus centang kalau udah beres.','notch-catatan'],
+  ['baru','Rekap mingguan','Lihat berapa lama kamu fokus dan di laptop, sama berapa gelas kamu minum minggu ini.','notch-rekap'],
+  ['baru','Kabar versi baru','Mulai versi ini, notch ngasih tau kalau ada Ceruk yang baru. Klik Update, sisanya jalan sendiri.','notch-update'],
+  ['baru','Baterai earphone','Sisa baterainya kelihatan di panel, dan kamu dikabari kalau tinggal 20%. Buat perangkat Bluetooth yang mengirim angkanya.','notch-earphone'],
   ['baru','Pilih suara keluar ke mana','Klik panah di sebelah volume, terus pilih speaker, headphone, atau layar. Nggak perlu buka setelan Windows.','baru-suara'],
-  ['baru','Mode gelap dan terang laptop','Tampilan Windows bisa kamu ganti langsung dari panel Ceruk, sekali klik.','baru-mode'],
+  ['baru','Mode gelap dan terang laptop','Ganti tampilan Windows sekali klik dari panel, atau pilih Otomatis biar terang waktu siang dan gelap mulai magrib.','baru-mode'],
+  ['beres','Setelan jadi satu','Pengaturan notch dan dock sekarang di satu tempat, nggak perlu bolak-balik tab.','notch-setelan'],
   ['beres','Lirik lebih gampang ketemu','Judul video yang ribet sekarang dirapikan dulu, dan liriknya dicari di dua sumber.','notch-lirik']]},
  {v:'0.2.4',tgl:'30 Desember 2026',isi:[
   ['baru','Pengingat minum','Target harian dan jedanya bisa diatur, plus ucapan selamat kalau tercapai.'],

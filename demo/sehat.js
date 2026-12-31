@@ -8,14 +8,14 @@ let sejak=Date.now(),tundaM=0,tundaR=0,regangAkhir=0;
 let ta,ajakKini=null;const sibukN=()=>['buka','kabar','hud','ajak'].some(c=>N.classList.contains(c));
 function ajak(o){if(sibukN())return false;ajakKini=o;$('#aj').textContent=o.j;$('#ai').textContent=o.i;$('#ag').innerHTML=o.g||'';$('#ag').className=o.kelas||'';$('#ab').replaceChildren(...(o.t||[]).map(([n,f,u])=>el('button',{className:u?'aksi':'klr',textContent:n,onclick:()=>{selesaiAjak();f?.()}})));
  $('#pita').replaceChildren(...(o.raya?Array.from({length:22},(_,i)=>{const p=el('i');p.style.cssText='left:'+(4+i*4.300)+'%;--w:'+['var(--a)','var(--pink)','var(--biru)','var(--jingga)'][i%4]+';--d:'+(i*7%10*.07).toFixed(2)+'s;--p:'+((i*13%9-4)*7)+'px';return p}):[]));
- N.classList.toggle('raya',!!o.raya);mata(false);clearTimeout(tm);N.classList.add('ajak');bentuk(true);hitungAjak(o.lama||20000);return true}
+ o.siap?.();N.classList.toggle('raya',!!o.raya);mata(false);clearTimeout(tm);N.classList.add('ajak');bentuk(true);hitungAjak(o.lama||20000);return true}
 const hitungAjak=t=>{clearTimeout(ta);ta=setTimeout(()=>{const o=ajakKini;selesaiAjak();o?.lewat?.()},t)};
 function selesaiAjak(){clearTimeout(ta);ajakKini=null;N.classList.remove('ajak','raya');bentuk(true);const n=antreK.shift();if(n)setTimeout(()=>kabar(...n),600)}
 /* kepotong volume atau notch dibuka: ajakannya belum dianggap selesai, nanti muncul lagi */
 function batalAjak(){if(!ajakKini)return;clearTimeout(ta);ajakKini=null;N.classList.remove('ajak','raya')}
 
 /* ---- minum ---- */
-const M=()=>{const m=S.minum;return{...m,n:m.tgl===hariIni()?m.n:0}},simpanM=p=>{S.minum={...M(),tgl:hariIni(),...p};ceruk.kirim('simpan',{minum:S.minum});gambarMinum()};
+const M=()=>{const m=S.minum;return{...m,n:m.tgl===hariIni()?m.n:0}},simpanM=p=>{S.minum={...M(),tgl:hariIni(),...p};if('n'in p)catat('m',p.n,true);ceruk.kirim('simpan',{minum:S.minum});gambarMinum()};
 const liter=n=>(n*250).toLocaleString('id-ID')+' ml',GELAS='<svg viewBox="0 0 60 70" aria-hidden="true"><defs><clipPath id="IDK"><path d="M9 6h42l-5 54a5 5 0 0 1-5 4.500H19a5 5 0 0 1-5-4.500Z"/></clipPath></defs><g clip-path="url(#IDK)"><rect class="gl" width="60" height="70"/><g class="air"><path d="M-60 6q7.500-6 15 0t15 0 15 0 15 0 15 0 15 0 15 0 15 0V80H-60Z"/></g></g><path class="bb" d="M9 6h42l-5 54a5 5 0 0 1-5 4.500H19a5 5 0 0 1-5-4.500Z"/></svg>';let noG=0;const gelas=()=>GELAS.replaceAll('IDK','gk'+ ++noG);
 function minum(d){const m=M(),n=Math.max(0,Math.min(40,m.n+d));if(n===m.n)return;simpanM(d>0?{n,akhir:Date.now()}:{n});tundaM=0;
  if(d>0&&n===m.target)rayakan();else if(d>0&&!N.classList.contains('buka'))setTimeout(()=>kabar('Mantap'+nm(),n<m.target?'Kurang '+(m.target-n)+' gelas lagi hari ini':'Udah '+n+' gelas hari ini'),500)}
@@ -36,7 +36,7 @@ let gk=0,sisaG=0,jalanG=false,tgk;
 function gambarRegang(gb){const[g,n,d]=GERAK[gk];if(gb||$('#rg').dataset.g!==g+JSON.stringify(S.kar)){$('#rg').innerHTML=orang(g);$('#rg').dataset.g=g+JSON.stringify(S.kar)}$('#rg').classList.toggle('balik',jalanG&&sisaG<=LAMA_G/2);$('#rj').textContent=n;$('#ri').textContent=d;$('#rgo').textContent=jalanG?'Berhenti':'Mulai';$('#rl').hidden=!jalanG;$('#rl').textContent=gk<GERAK.length-1?'Lewati':'Selesai';
  $('#rs').textContent=jalanG?sisaG+' detik':lamaJ((Date.now()-sejak)/60000)+' di laptop';isi($('#rc'),GERAK.map(([,n],i)=>[i,n]),gk,v=>{gk=v;sisaG=LAMA_G;gambarRegang()});isi($('#rjd'),JEDA_R,S.regang.jeda,v=>{S.regang.jeda=v;ceruk.kirim('simpan',{regang:{jeda:v}});gambarRegang()});$('#rb').style.width=jalanG?(1-sisaG/LAMA_G)*100+'%':'0'}
 function berhentiG(){clearInterval(tgk);jalanG=false;gk=0;gambarRegang()}
-function beresG(){berhentiG();regangAkhir=Date.now();tundaR=0;N.classList.remove('buka');segar();bentuk(true);setTimeout(()=>kabar('Mantap'+nm()+', beres!','Badan lebih enteng, yuk lanjut lagi'),450)}
+function beresG(){berhentiG();catat('r',1);regangAkhir=Date.now();tundaR=0;N.classList.remove('buka');segar();bentuk(true);setTimeout(()=>kabar('Mantap'+nm()+', beres!','Badan lebih enteng, yuk lanjut lagi'),450)}
 const lanjutG=()=>{if(gk<GERAK.length-1){gk++;sisaG=LAMA_G;gambarRegang()}else beresG()};
 function mulaiG(){jalanG=true;sisaG=LAMA_G;clearInterval(tgk);tgk=setInterval(()=>{if(--sisaG<=0)lanjutG();else gambarRegang()},1000);gambarRegang()}
 $('#rgo').onclick=()=>jalanG?berhentiG():(mulaiG());$('#rl').onclick=lanjutG;
@@ -47,7 +47,6 @@ function cekSehat(diam=0){if(!S||document.hidden||jalan()||jalanG||sibukN()||dia
  const lamaR=n-Math.max(sejak,regangAkhir);if(R.jeda&&lamaR>=menit(R.jeda)&&n>=tundaR){const g=GERAK[Math.floor(n/60000)%3][0];ajak({j:'Stretching dulu sebentar'+nm(),i:'Kamu sudah lihat laptop lebih dari '+jamTeks((n-Math.max(sejak,regangAkhir))/60000)+'. Sebelum lanjut, yuk peregangan dikit.',g:orang(g),kelas:'or',lama:25000,t:[['Nanti',()=>{tundaR=Date.now()+menit(10)}],['Yuk, mulai',()=>{gk=0;bukaRutin(2);mulaiG()},1]],lewat:()=>{tundaR=Date.now()+menit(10)}});return}
  if(m.jeda&&m.n<m.target&&n-Math.max(m.akhir||0,mulaiNyala)>=menit(m.jeda)&&n>=tundaM)ajak({j:'Waktunya minum'+nm(),i:m.n?'Baru '+m.n+' dari '+m.target+' gelas hari ini. Yuk, segelas dulu.':'Hari ini belum minum. Yuk, mulai dari segelas.',g:gelas(),kelas:'gls',t:[['Nanti',()=>{tundaM=Date.now()+menit(15)}],['Sudah minum',()=>minum(1),1]],lewat:()=>{tundaM=Date.now()+menit(Math.min(30,m.jeda))}});if(ajakKini)$('#ag').style.setProperty('--isi',Math.max(.15,m.n/m.target))}
 $('#mg').insertAdjacentHTML('afterbegin',gelas());
-ceruk.pada('layar',x=>{sejak=x.sejak;if(S&&N.classList.contains('buka')&&N.dataset.tab==='fokus'&&!jalanG){gambarRegang();gambarMinum()}cekSehat(x.diam)});
 const gambarSehat=()=>{gambarMinum();gambarRegang()};
 
 /* ---- baterai: penuh, tinggal 20%, dan tinggal 10%; masing-masing sekali sampai keadaannya berubah ---- */
