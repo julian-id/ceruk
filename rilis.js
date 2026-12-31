@@ -8,7 +8,7 @@ const RILIS=[
   ['baru','Baterai earphone','Sisa baterainya kelihatan di panel, dan kamu dikabari kalau tinggal 20%. Buat perangkat Bluetooth yang mengirim angkanya.','notch-earphone'],
   ['baru','Pilih suara keluar ke mana','Klik panah di sebelah volume, terus pilih speaker, headphone, atau layar. Nggak perlu buka setelan Windows.','baru-suara'],
   ['baru','Mode gelap dan terang laptop','Ganti tampilan Windows sekali klik dari panel, atau pilih Otomatis biar terang waktu siang dan gelap mulai magrib.','baru-mode'],
-  ['beres','Setelan jadi satu','Pengaturan notch dan dock sekarang di satu tempat, nggak perlu bolak-balik tab.','notch-setelan'],
+  ['beres','Setelan jadi satu','Pengaturan notch dan dock sekarang di satu tempat, dengan nama dan pilihan yang lebih gampang dipahami.','notch-setelan'],
   ['beres','Lirik lebih gampang ketemu','Judul video yang ribet sekarang dirapikan dulu, dan liriknya dicari di dua sumber.','notch-lirik']]},
  {v:'0.2.4',tgl:'30 Desember 2026',isi:[
   ['baru','Pengingat minum','Target harian dan jedanya bisa diatur, plus ucapan selamat kalau tercapai.'],
