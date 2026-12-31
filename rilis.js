@@ -1,7 +1,10 @@
 /* Isi bagian "Yang baru" di website dan catatan rilis di GitHub. Tiap rilis: tambah satu entri di paling atas. */
 const RILIS=[
  {v:'0.2.5',tgl:'31 Desember 2026',isi:[
-  ['baru','Ceruk Pro','Sembilan alat kerja di tab bintang: ambil layar, teks cepat, ruang kerja, PDF, kirim dari HP, dan lainnya. Tiap fitur bisa kamu coba sekali.','notch-pro'],
+  ['baru','Ceruk Pro','Dua belas alat kerja di tab bintang: ambil layar, teks cepat, ruang kerja, PDF, kirim dari HP, dan lainnya. Tiap fitur bisa kamu coba sekali.','notch-pro'],
+  ['baru','Tanda tangan di PDF','Gambar tanda tangan kamu sekali, terus tempel ke PDF. Nggak perlu print dan scan lagi.','isi-ttd'],
+  ['baru','Cap foto massal','Kasih nama toko atau logo ke sampai 200 foto sekaligus. Foto aslinya nggak diubah.','isi-cap'],
+  ['baru','QR kilat','Link atau tulisan langsung jadi QR. File juga bisa, lewat Wi-Fi yang sama atau Google Drive kamu.','isi-qr'],
   ['baru','Lima tema baru','Aurora, Batik, Retro, Neon, dan Senja, buat notch sekaligus dock. Gaya Kaca juga pindah ke Ceruk Pro, tapi yang udah memakainya tetap bisa.','notch-tema'],
   ['baru','Volume tiap aplikasi','Kecilin musiknya aja tanpa ngecilin suara rapat. Tiap aplikasi punya gesernya sendiri di panel.','baru-suara'],
   ['baru','Catatan cepat','Tulis tugas atau hal yang jangan sampai lupa langsung di notch, terus centang kalau udah beres.','notch-catatan'],
