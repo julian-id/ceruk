@@ -76,7 +76,7 @@ async function unduhan(){if(document.hidden||Date.now()-tU<115e3)return;tU=Date.
 unduhan();setInterval(unduhan,12e4);document.addEventListener('visibilitychange',unduhan);
 
 /* obrolannya muncul satu-satu waktu kelihatan, sekali saja */
-if(!diam)new IntersectionObserver((x,o)=>{if(!x[0].isIntersecting)return;o.disconnect();$$('.chat p').forEach((p,i)=>p.animate([{transform:'translateY(14px) scale(.94)',opacity:0},{transform:'none',opacity:1}],{duration:380,delay:120+i*420,fill:'backwards',easing:'cubic-bezier(.2,.9,.25,1.06)'}))}).observe($('.chat'));
+if(!diam)new IntersectionObserver((x,o)=>{if(!x[0].isIntersecting)return;o.disconnect();$$('.chat p').forEach((p,i)=>p.animate([{transform:'translateY(14px) scale(.94)',opacity:0},{transform:'none',opacity:1}],{duration:380,delay:120+i*330,fill:'backwards',easing:'cubic-bezier(.2,.9,.25,1.06)'}))}).observe($('.chat'));
 /* dua karakter: kedip sesekali, nyapa kalau diklik */
 $$('.org').forEach((b,i)=>{const m=b.querySelector('img'),q=b.querySelector('span'),merem=y=>m.src='gambar/orang-'+b.dataset.org+(y?'-merem':'')+'.png';let t;if(!diam)(function kedip(){setTimeout(()=>{if(!document.hidden){merem(true);setTimeout(()=>merem(false),140)}kedip()},3800+Math.random()*3000)})();
  b.onclick=()=>{const j=new Date().getHours(),w=j<4||j>17?'malam':j<11?'pagi':j<15?'siang':'sore';q.textContent=i?satu(['Cobain dock-nya di atas!','Gayanya bisa diganti, lho','Semangat hari ini!']):'Selamat '+w+'!';b.classList.add('sapa');clearTimeout(t);t=setTimeout(()=>b.classList.remove('sapa'),2400)}});
