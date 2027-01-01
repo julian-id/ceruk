@@ -1,6 +1,9 @@
 /* Isi bagian "Yang baru" di website dan catatan rilis di GitHub. Tiap rilis: tambah satu entri di paling atas. */
 const RILIS=[
  {v:'0.2.6',tgl:'1 Januari 2027',isi:[
+  ['baru','Angka kilat','Ketik angka atau hitungan, langsung keluar rupiah, terbilang, PPN, dan diskonnya. Bagian dari Ceruk Pro.','isi-angka'],
+  ['baru','Ganti nama massal','Sampai 500 file dikasih nama rapi dan bernomor sekaligus, dan bisa dibatalin. Bagian dari Ceruk Pro.','isi-nama'],
+  ['baru','Salin berurutan','Salin beberapa teks dulu, terus tempel satu-satu pakai Ctrl+V. Pas buat ngisi formulir dari Excel. Bagian dari Ceruk Pro.','isi-urut'],
   ['baru','Ambil layar pakai PrtSc','Tinggal tekan tombol PrtSc di keyboard, terus pilih bagian yang mau diambil. Kalau PrtSc lagi dipakai aplikasi lain, Ctrl+Alt+S tetap jalan. Ini bagian dari Ceruk Pro.','isi-tangkap'],
   ['beres','Penjelasan lirik lebih singkat','Keterangan di Setelan sekarang lebih gampang dipahami. Lirik tetap mati sampai kamu nyalakan sendiri.','notch-lirik'],
   ['beres','Salin gambar udah jalan','Hasil ambil layar dan gambar QR sekarang beneran kesalin, tinggal tempel di chat atau dokumen. Gambar yang kamu salin juga bisa langsung dicoret.','isi-qr'],
