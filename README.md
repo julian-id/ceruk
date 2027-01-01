@@ -30,7 +30,7 @@ Notch dan dock buat Windows 10 dan 11. Jadwal ibadah, lagu, lirik, timer fokus, 
 
 ## Ceruk Pro
 
-Dua belas alat berbayar di tab bintang: ambil layar dan salin teksnya, coret dan blur, layar privasi, teks cepat, ruang kerja, PDF, tanda tangan di PDF, QR kilat, cap foto massal, kirim dari HP, rapiin folder Download, dan lima tema plus gaya Kaca. Tiap fitur bisa dicoba sekali. Harga perkenalan Rp39.000, bayar sekali: [beli di sini](https://lynk.id/juragancuanid/8qwqknqo58ww). Fitur lainnya tetap gratis.
+Dua belas alat berbayar di tab bintang: ambil layar dan salin teksnya, coret dan blur, layar privasi, teks cepat, ruang kerja, PDF, tanda tangan di PDF, QR kilat, cap foto massal, kirim dari HP, rapiin folder Download, dan lima tema plus gaya Kaca. Tiap fitur bisa dicoba sekali. Harga perkenalan Rp39.000 sampai 10 Januari 2027, habis itu Rp59.000, bayar sekali: [beli di sini](https://lynk.id/juragancuanid/8qwqknqo58ww). Fitur lainnya tetap gratis.
 
 ## Cara pasang
 

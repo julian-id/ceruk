@@ -102,19 +102,28 @@ footer{position:relative;margin-top:clamp(150px,18vw,250px);background:var(--b4)
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 
 /* ceruk pro */
-.pro-atas{display:grid;grid-template-columns:1fr auto;gap:24px clamp(24px,5vw,64px);align-items:end}
-.harga{display:grid;justify-items:start;gap:4px}.harga p{display:flex;align-items:baseline;gap:12px;white-space:nowrap}.harga s{color:var(--redup);font-size:20px}.harga b{font:400 clamp(38px,4.6vw,54px)/1 var(--judul);letter-spacing:-.03em}.harga small{color:var(--redup);font-size:15px}.harga .unduh{margin-top:12px}
-.pro-isi{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(22px,3.5vw,44px);margin-top:36px;align-items:start}
+.pro-isi{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(22px,3.5vw,44px);margin-top:clamp(56px,7vw,88px);align-items:center}.pro-tema h3{font-size:28px}.pro-tema p{margin:10px 0 16px;color:var(--redup);max-width:36ch}
 #pG{display:flex;justify-content:center;aspect-ratio:1.45}#pG img{width:min(520px,96%);height:auto;align-self:flex-start}#pT{margin-top:14px}
 #pL{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(30px,4vw,48px) clamp(20px,3vw,36px);margin-top:36px}
 #pL .langit{display:flex;justify-content:center;aspect-ratio:1.72}#pL img{width:92%;height:auto;align-self:flex-start}#pL .utuh img{width:100%;height:100%;object-fit:cover}
 #pL h3{display:flex;align-items:center;gap:10px;margin-top:16px;font-size:22px}#pL h3 svg{color:var(--aksen);flex:none}#pL .isiK p{margin-top:6px;color:var(--redup);font-size:17px;line-height:1.5}#pL .isiK .guna{color:var(--tinta)}
 #pL .lebar{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,3vw,36px);align-items:center}#pL .lebar h3{margin-top:0;font-size:28px}
-#pL+.pro-atas{margin-top:clamp(64px,8vw,104px)}
-.cara{list-style:none;padding:0;counter-reset:c;display:grid;gap:22px;align-content:center;height:100%}.cara li{counter-increment:c;display:grid;grid-template-columns:40px 1fr;column-gap:14px}.cara li:before{content:counter(c);grid-row:1/3;width:40px;height:40px;border-radius:13px;display:grid;place-items:center;background:var(--tombol);color:var(--tblteks);font:400 20px/1 var(--judul)}.cara b{font-size:19px;line-height:1.35}.cara span{color:var(--redup);font-size:17px;line-height:1.5}
+.cara{list-style:none;padding:0;counter-reset:c;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px clamp(20px,3vw,36px);margin-top:44px}.cara li{counter-increment:c;display:grid;grid-template:auto 1fr/40px 1fr;column-gap:14px}.cara li:before{content:counter(c);grid-row:1/3;width:40px;height:40px;border-radius:13px;display:grid;place-items:center;background:var(--tombol);color:var(--tblteks);font:400 20px/1 var(--judul)}.cara b{font-size:19px;line-height:1.35}.cara span{color:var(--redup);font-size:17px;line-height:1.5}
 @media(max-width:760px){#pL,#pL .lebar{grid-template-columns:minmax(0,1fr)}#pL .lebar{gap:0}#pL .lebar h3{margin-top:16px;font-size:22px}}
-.pro>.kecil{margin-top:22px}
-@media(max-width:860px){.pro-atas,.pro-isi{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){.pro-isi{grid-template-columns:minmax(0,1fr)}}
+
+/* harga: tiap paket digambar sebagai layar laptop, namanya nempel di notch */
+.harga{--h:var(--h2)}.paket{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:clamp(18px,2.4vw,28px);margin-top:40px}
+.pkt{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;padding:74px clamp(22px,3vw,38px) 34px;border-radius:26px;background:var(--panel);border:1px solid var(--garis)}
+.pkt-n{position:absolute;top:-1px;left:50%;transform:translateX(-50%);min-width:136px;padding:8px 26px 11px;border-radius:0 0 19px 19px;background:#0b0d0c;color:#eef3ea;text-align:center;font-size:20px;line-height:1.2}
+.pkt-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 14px}.pkt-h b{font:400 clamp(46px,5.6vw,68px)/1 var(--judul);letter-spacing:-.04em}.pkt-h s{font-size:21px;color:var(--redup)}
+.pkt-k{margin-top:8px;font-size:16px;color:var(--redup)}.pkt-t{margin-top:22px;font-size:20px;line-height:1.4;text-wrap:balance}
+.pkt .unduh{align-self:stretch;margin-top:22px;text-align:center}.pkt:not(.pkt-pro) .unduh{background:none;color:inherit;box-shadow:inset 0 0 0 1.5px var(--garis)}
+.pkt ul{list-style:none;padding:0;margin-top:26px;width:100%;display:grid;gap:11px 24px;font-size:16.5px;line-height:1.4}
+.pkt li{position:relative;padding-left:28px}.pkt li:before{content:"";position:absolute;left:3px;top:.28em;width:13px;height:7px;border:solid var(--aksen);border-width:0 0 2px 2px;transform:rotate(-45deg);border-radius:1px}
+.pkt-pro{background:#163d3d;border-color:#163d3d;color:#eef5f1}.pkt-pro .pkt-h s,.pkt-pro .pkt-k{color:#b4cdc6}.pkt-pro ul{grid-template-columns:repeat(2,minmax(0,1fr))}.pkt-pro li:before{border-color:#f3b983}
+.pkt-b{position:absolute;z-index:-1;left:0;bottom:0;width:100%;height:62%;stroke:none}.pkt-b path{fill:#1c4a48}.pkt-b path+path{fill:#21534f}
+@media(max-width:900px){.paket{grid-template-columns:minmax(0,1fr)}.pkt-pro{order:-1}.cara{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){.pkt-pro ul{grid-template-columns:minmax(0,1fr)}}
 
 /* latar: motif tipis, punggung bukit di tiap bagian, dan pemandangan penutup. Semuanya diam supaya ringan */
 #isi{background:var(--motif) 50% 0/520px 470px}
