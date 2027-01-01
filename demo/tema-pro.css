@@ -1,0 +1,31 @@
+/* Tema Pro. Warna dasarnya di sini, hiasannya cuma dipakai saat body.pola (warna bawaan tema, bukan warna sendiri) */
+[data-tema=aurora]{--n:#0c1626;--s:#1a2a40;--t:#dcebe8;--m:#9db6bd;--a:#7ef0c1;--ink:#062018}
+[data-tema=batik]{--n:#33190f;--s:#4a281a;--t:#f3e4cf;--m:#d0b190;--a:#e6b45c;--ink:#2c1606}
+[data-tema=retro]{--n:#c0c0c0;--s:#d9d9d9;--t:#111111;--m:#3d3d3d;--a:#000080;--ink:#fff}
+[data-tema=neon]{--n:#08060f;--s:#1b1530;--t:#e8e4f5;--m:#a89fc4;--a:#3df0ff;--ink:#032126}
+[data-tema=senja]{--n:#33163a;--s:#4c2650;--t:#fae6dc;--m:#dcb3bb;--a:#ffb27a;--ink:#3a1508}
+
+[data-tema=aurora].pola :is(#notch,.dock,.kal){background:radial-gradient(70% 90% at 15% 100%,#25c48a73,#25c48a00 70%),radial-gradient(60% 100% at 88% 100%,#8a5cf08c,#8a5cf000 70%),radial-gradient(50% 60% at 55% 110%,#2a9fd680,#2a9fd600 70%),var(--bg)}
+[data-tema=aurora].pola #notch.buka{background-size:140% 100%,150% 100%,120% 100%,auto;animation:aurora 24s steps(96) infinite alternate}
+@keyframes aurora{from{background-position:0 0,100% 0,20% 0,0 0}to{background-position:90% 0,10% 0,80% 0,0 0}}
+
+[data-tema=senja].pola :is(#notch,.kal){background:linear-gradient(180deg,#33163a00 14px,#7a2f5266 55%,#b0482f99),var(--bg)}
+[data-tema=senja].pola .dock{background:linear-gradient(90deg,#7a2f5299,#b0482f99 50%,#7a2f5299),var(--bg)}
+
+/* kawung: empat kelopak yang bertemu di tengah */
+[data-tema=batik].pola :is(#notch,.dock,.kal){background:linear-gradient(180deg,#33190f 14px,#33190f00 60%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36'%3E%3Cg fill='none' stroke='%23e6b45c' stroke-opacity='.26' stroke-width='1.200'%3E%3Cg id='k'%3E%3Cellipse cx='9' cy='9' rx='11' ry='5' transform='rotate(45 9 9)'/%3E%3Cellipse cx='27' cy='27' rx='11' ry='5' transform='rotate(45 27 27)'/%3E%3Cellipse cx='27' cy='9' rx='11' ry='5' transform='rotate(-45 27 9)'/%3E%3Cellipse cx='9' cy='27' rx='11' ry='5' transform='rotate(-45 9 27)'/%3E%3C/g%3E%3C/g%3E%3Cg fill='%23e6b45c' fill-opacity='.3'%3E%3Ccircle cx='9' cy='9' r='1.300'/%3E%3Ccircle cx='27' cy='27' r='1.300'/%3E%3Ccircle cx='27' cy='9' r='1.300'/%3E%3Ccircle cx='9' cy='27' r='1.300'/%3E%3C/g%3E%3C/svg%3E"),var(--bg)}
+[data-tema=batik].pola .dock{box-shadow:inset 0 0 0 1px #e6b45c80}
+
+[data-tema=neon].pola #notch{box-shadow:inset 0 -1.5px 0 #ff3dd0,inset 0 -9px 14px -8px #ff3dd0}
+[data-tema=neon].pola #notch:is(.buka,.ajak,.kabar){box-shadow:inset 0 -1.5px 0 #ff3dd0,inset 1.5px 0 0 #3df0ff,inset -1.5px 0 0 #3df0ff,inset 0 -14px 18px -12px #ff3dd0}
+[data-tema=neon].pola :is(.dock,.kal),[data-tema=neon].pola.island #notch{box-shadow:inset 0 0 0 1.5px #3df0ff,inset 0 0 12px #ff3dd066}
+
+[data-tema=retro].pola{font-family:Tahoma,"MS Sans Serif","Segoe UI",sans-serif}
+[data-tema=retro].pola :is(#notch,.dock,.kal){border-radius:0!important;box-shadow:inset 1px 1px 0 #fff,inset -1px -1px 0 #000,inset 2px 2px 0 #dfdfdf,inset -2px -2px 0 #808080}
+[data-tema=retro].pola #notch:before,[data-tema=retro].pola #notch:after{opacity:0}
+[data-tema=retro].pola .tabs{background:linear-gradient(90deg,#000080,#1084d0);margin:-4px -10px 0;padding:0 4px;--emas:#ffe08a;--t:#fff;--m:#d5e4f5}
+[data-tema=retro].pola .tabs button[aria-selected=true]{background:#ffffff38;color:#fff}
+[data-tema=retro].pola :is(.klr,.aksi,.ub,.seg,.kel,.kel button,.seg button,.lima>*,.tl,.kolom,.baris,.ap i,.krt,.taruh,.utama){border-radius:0!important}
+[data-tema=retro].pola :is(.klr,.aksi,.ub,.tl){box-shadow:inset 1px 1px 0 #fff,inset -1px -1px 0 #555}
+[data-tema=retro].pola .kolom{background:#fff;box-shadow:inset 1px 1px 0 #808080,inset -1px -1px 0 #fff}
+@media(prefers-reduced-motion:reduce){[data-tema=aurora].pola #notch.buka{animation:none}}
