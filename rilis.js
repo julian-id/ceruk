@@ -4,6 +4,7 @@ const RILIS=[
   ['baru','Ambil layar pakai PrtSc','Tinggal tekan tombol PrtSc di keyboard, terus pilih bagian yang mau diambil. Kalau PrtSc lagi dipakai aplikasi lain, Ctrl+Alt+S tetap jalan. Ini bagian dari Ceruk Pro.','isi-tangkap'],
   ['beres','Penjelasan lirik lebih singkat','Keterangan di Setelan sekarang lebih gampang dipahami. Lirik tetap mati sampai kamu nyalakan sendiri.','notch-lirik'],
   ['beres','Salin gambar udah jalan','Hasil ambil layar dan gambar QR sekarang beneran kesalin, tinggal tempel di chat atau dokumen. Gambar yang kamu salin juga bisa langsung dicoret.','isi-qr'],
+  ['beres','Update lebih aman','Ceruk sekarang cuma mau memasang update yang punya tanda tangan asli dari pembuatnya.','notch-update'],
   ['beres','Karakter hijab lebih rapi','Kerudungnya digambar ulang, jadi nggak nutupin mata lagi dan dahinya bersih.','notch-karakter']]},
  {v:'0.2.5',tgl:'31 Desember 2026',isi:[
   ['baru','Ceruk Pro','Dua belas alat kerja di tab bintang: ambil layar, teks cepat, ruang kerja, PDF, kirim dari HP, dan lainnya. Tiap fitur bisa kamu coba sekali.','notch-pro'],

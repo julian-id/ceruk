@@ -2,7 +2,7 @@
 
 Notch dan dock buat Windows 10 dan 11. Jadwal ibadah, lagu, lirik, timer fokus, dan aplikasi favorit kamu, langsung dari tepi layar. Gratis.
 
-**[Buka websitenya dan coba demonya](https://prizhaltj.github.io/ceruk/)** · **[Download Ceruk](https://github.com/prizhaltj/ceruk/releases/latest/download/Pasang-Ceruk.exe)** (97 MB, Windows 64-bit)
+**[Buka websitenya dan coba demonya](https://julian-id.github.io/ceruk/)** · **[Download Ceruk](https://github.com/julian-id/ceruk/releases/latest/download/Pasang-Ceruk.exe)** (97 MB, Windows 64-bit)
 
 ![Notch, dock, dan judul Ceruk](gambar/bagikan.png)
 
@@ -52,6 +52,6 @@ Ceruk nggak punya akun, iklan, atau pelacak. Setelan dan pilihan agama disimpan 
 - Tanggal hari besar yang bertanda "sekitar" itu hasil hitungan, jadi bisa beda sehari dari penetapan resmi.
 - Repositori ini berisi website dan file pemasangnya, bukan kode sumber aplikasinya.
 
-Nemu masalah? [Laporin di sini](https://github.com/prizhaltj/ceruk/issues).
+Nemu masalah? [Laporin di sini](https://github.com/julian-id/ceruk/issues).
 
 Data tempat dari [GeoNames](https://www.geonames.org/), lisensi CC BY 4.0.
