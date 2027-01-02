@@ -58,7 +58,7 @@ h1{font-size:clamp(38px,6vw,68px);font-weight:300}
 .kabar b{font:400 23px/1.2 var(--judul);letter-spacing:-.015em}.kabar span{color:var(--redup);font-size:16px;line-height:1.5}.kabar [aria-selected=true],.kabar [aria-selected=true]:hover{background:#0b0d0c;color:#dfe4de;box-shadow:none}.kabar [aria-selected=true] span{color:#a0a9a3}[data-mode=gelap] .kabar [aria-selected=true]{background:#050707}
 .cap{font-style:normal;font-size:13.5px;line-height:1;padding:5px 10px;border-radius:8px;background:#a9d86e;color:#14200a;white-space:nowrap}.cap.beres{background:#f3b983;color:#33180a}
 .lama{margin-top:34px}.lama h3{font-size:23px;margin-bottom:14px}.lama summary b{margin-right:10px}.lama summary span{color:var(--redup)}.lama summary b{color:var(--tinta)}.lama ul{list-style:none;padding:0 20px 18px;display:grid;gap:12px}.lama li{display:grid;grid-template-columns:92px 1fr;gap:12px;align-items:start}.lama li .cap{justify-self:start;margin-top:2px}.lama li b,.lama li span{display:block}.lama li span{color:var(--redup);font-size:16px}
-@media(max-width:940px){.etalase{grid-template-columns:minmax(0,1fr)}#bG{position:relative;top:0;align-self:auto;height:430px}#bG img{align-self:center}}
+@media(max-width:940px){.etalase{grid-template-columns:minmax(0,1fr)}#bG{position:relative;top:0;align-self:auto;height:clamp(260px,72vw,400px)}#bG img{align-self:center}}
 @media(max-width:560px){.kabar button{padding:16px 18px}.lama li{grid-template-columns:1fr;gap:6px}}
 
 /* bagian */

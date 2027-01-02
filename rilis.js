@@ -1,5 +1,9 @@
 /* Isi bagian "Yang baru" di website dan catatan rilis di GitHub. Tiap rilis: tambah satu entri di paling atas. */
 const RILIS=[
+ {v:'0.2.7',tgl:'2 Januari 2027',isi:[
+  ['baru','Peregangan lebih hidup','Orang di tab Peregangan sekarang gerak dari leher, bahu, sampai pinggang, dan matanya ikut kedip. Jadi lebih gampang diikutin.','notch-regang'],
+  ['baru','Kirim bug atau ide dari web','Ada formnya di bagian bawah halaman ini, bisa sekalian kirim foto atau video. Yang kamu kirim cuma bisa dibuka pembuat Ceruk.','form-masukan'],
+  ['beres','Lengan panjang buat karakter hijab','Waktu peregangan, baju karakter hijab sekarang lengannya panjang sampai pergelangan tangan.','notch-regang-hijab']]},
  {v:'0.2.6',tgl:'1 Januari 2027',isi:[
   ['baru','Angka kilat','Ketik angka atau hitungan, langsung keluar rupiah, terbilang, PPN, dan diskonnya. Bagian dari Ceruk Pro.','isi-angka'],
   ['baru','Ganti nama massal','Sampai 500 file dikasih nama rapi dan bernomor sekaligus, dan bisa dibatalin. Bagian dari Ceruk Pro.','isi-nama'],
