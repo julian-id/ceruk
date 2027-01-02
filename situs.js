@@ -28,8 +28,7 @@ let tg=0;addEventListener('scroll',()=>{if(!tg)tg=requestAnimationFrame(()=>{tg=
  R.isi.forEach(([j,n,t],i)=>{const b=el('button',{role:'tab'},cap(j),el('b',{textContent:n}),el('span',{textContent:t}));b.onclick=()=>{buka(i);const s=$('#bG');if(s.getBoundingClientRect().top<0)s.scrollIntoView({block:'center'})};b.onkeydown=e=>{const d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();buka((i+d+R.isi.length)%R.isi.length,true)}};P.append(b)});buka(0);
  $('#bS').append(el('h3',{textContent:'Versi sebelumnya'}),...lama.map((r,i)=>el('details',{open:!i&&R.isi.length<4},el('summary',{},el('span',{},el('b',{textContent:r.v}),' '+r.tgl)),el('ul',{},...r.isi.map(([j,n,t])=>el('li',{},cap(j),el('div',{},el('b',{textContent:n}),el('span',{textContent:t}))))))))}
 
-/* harga perkenalan selesai 10 Januari 2027 tengah malam WIB; harga di Lynk harus ikut diganti di waktu yang sama */
-{const gantiHarga=()=>{const sisa=Date.parse('2027-01-11T00:00:00+07:00')-Date.now();if(sisa<=0){$('#hN').textContent='Rp59.000';$('#hK').textContent='Bayar sekali, tanpa langganan'}else setTimeout(gantiHarga,Math.min(sisa+500,36e5))};gantiHarga()}
+
 
 /* Windows biasa lawan pakai Ceruk: garisnya bisa digeser, dan tiap kegunaan mengganti isi notch-nya */
 {const L=$('#bdL'),O=$('#bdO'),M=$('#bdM'),Q=$('#bdQ'),X=$('#bdX'),G=$('#bdG'),geser=n=>{X.value=n;L.style.setProperty('--x',n+'%')},/* di HP layarnya sempit, jadi garisnya berhenti di pinggir biar notch-nya utuh */rehat=()=>L.clientWidth<600?7:22,GUNA=[
